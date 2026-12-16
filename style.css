@@ -386,6 +386,19 @@ nav ul a:hover {
   flex: 1;
 }
 
+.card-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  font-size: 0.8rem;
+  color: var(--text);
+  margin-top: -0.5rem;
+}
+
+.card-meta .role {
+  color: var(--accent-light);
+  font-weight: 600;
+}
 /* ============================================================
    CONTACT
 ============================================================ */
@@ -477,6 +490,10 @@ footer a:hover {
 
   .section {
     padding: 4rem 1.25rem;
+  }
+
+  .section-alt + .section-alt {
+    padding-top: 0;
   }
 
   .hero {
